@@ -1,0 +1,20 @@
+#include<bits/stdc++.h>
+using namespace std ;
+int main(){
+    int t ; cin >> t ;
+    while(t--){
+        int n , m ;
+    cin >> n >> m ;
+    int a[n] ;
+    for(int &x : a) cin >> x ;
+    bool check = false ;
+    for(int i=0;i<n;i++){
+        if(a[i]==m){
+            cout << i+1 << endl ;
+            check = true ;
+            break ;
+        }
+    }
+    if(!check) cout << -1 << endl ;
+    }
+}
